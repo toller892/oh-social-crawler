@@ -1,0 +1,24 @@
+{
+  "platforms": {
+    "twitter": {
+      "enabled": false,
+      "apiKey": "",
+      "rateLimit": 100
+    },
+    "reddit": {
+      "enabled": false,
+      "apiKey": "",
+      "rateLimit": 60
+    },
+    "weibo": {
+      "enabled": false,
+      "apiKey": "",
+      "rateLimit": 50
+    }
+  },
+  "analysis": {
+    "sentiment": true,
+    "summarize": true,
+    "extractKeywords": true
+  }
+}

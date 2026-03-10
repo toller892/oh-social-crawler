@@ -1,0 +1,23 @@
+{
+  "name": "oh-social-crawler",
+  "version": "1.0.0",
+  "description": "Social media data collection for OpenClaw",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "openclaw",
+    "social-media",
+    "crawler",
+    "scraper",
+    "data-collection"
+  ],
+  "author": "Tony",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
